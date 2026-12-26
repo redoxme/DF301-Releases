@@ -7,8 +7,8 @@
   "downloads": {
     "windows_x64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/filemask-v0.0.1/FileMask_0.0.1_x64-setup.exe",
-      "sha256": "",
-      "size_mb": 110.0
+      "sha256": "E9D22FBEF8792FD3215EA24C75382953260F975C9FC8176476AE05CE11A6A6CD",
+      "size_mb": 110.49
     },
     "macos_arm64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/filemask-v0.0.1/FileMask_v0.0.1_AppleSilicon-M1-M4-arm64.dmg",
