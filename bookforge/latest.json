@@ -7,7 +7,7 @@
   "downloads": {
     "windows_x64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/bookforge-v0.2.0/BookForge_0.2.0_x64-setup.exe",
-      "sha256": "E9AA935A678227179A29C507AD7F6BA079AEC1815707019E7B88736755E272FC",
+      "sha256": "52A4A5A9B3F07A9D5DF39FFCB40F4F46BE1A9267E1CF133663E3CB8EF872B5A8",
       "size_mb": 5.34
     },
     "macos_arm64": {
