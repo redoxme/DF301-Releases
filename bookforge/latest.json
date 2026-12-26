@@ -1,0 +1,24 @@
+{
+  "product": "书库数字化工厂（BookForge）",
+  "author": "DF301",
+  "version": "0.2.0",
+  "release_date": "2026-12-26",
+  "notes": "1. 升级为纯 Rust 原生内核，Windows 安装包缩减至 5.34 MB；\n2. 首页合并为一体化数字化工作台，支持 EPUB / MOBI / PDF 复选导出；\n3. 拆分「系统设置」与「关于」页面，默认联网并接入在线更新。",
+  "downloads": {
+    "windows_x64": {
+      "url": "https://github.com/redoxme/DF301-Releases/releases/download/bookforge-v0.2.0/BookForge_0.2.0_x64-setup.exe",
+      "sha256": "E9AA935A678227179A29C507AD7F6BA079AEC1815707019E7B88736755E272FC",
+      "size_mb": 5.34
+    },
+    "macos_arm64": {
+      "url": "https://github.com/redoxme/DF301-Releases/releases/download/bookforge-v0.2.0/BookForge_v0.2.0_AppleSilicon-M1-M4-arm64.dmg",
+      "sha256": "",
+      "size_mb": 12.0
+    },
+    "macos_x64": {
+      "url": "https://github.com/redoxme/DF301-Releases/releases/download/bookforge-v0.2.0/BookForge_v0.2.0_Intel-x64.dmg",
+      "sha256": "",
+      "size_mb": 12.5
+    }
+  }
+}

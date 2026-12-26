@@ -1,22 +1,24 @@
 {
+  "product": "文件脱敏（离线版 / FileMask）",
+  "author": "DF301",
   "version": "0.0.1",
   "release_date": "2026-12-26",
-  "notes": "v0.0.1 首发离线版本：支持 PDF/Word/PNG/JPG 一键脱敏、对照表微调、排版核对、Word/MD 反向还原与离线激活。",
+  "notes": "1. 离线法律文书提取、精修、脱敏与反向还原正式发布；\n2. 接入 GitHub + 腾讯云 COS（预留）在线更新检测。",
   "downloads": {
     "windows_x64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/filemask-v0.0.1/FileMask_0.0.1_x64-setup.exe",
       "sha256": "",
-      "size_mb": 109.8
+      "size_mb": 110.0
     },
     "macos_arm64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/filemask-v0.0.1/FileMask_v0.0.1_AppleSilicon-M1-M4-arm64.dmg",
       "sha256": "",
-      "size_mb": 135.0
+      "size_mb": 130.0
     },
     "macos_x64": {
       "url": "https://github.com/redoxme/DF301-Releases/releases/download/filemask-v0.0.1/FileMask_v0.0.1_Intel-x64.dmg",
       "sha256": "",
-      "size_mb": 138.0
+      "size_mb": 135.0
     }
   }
 }
